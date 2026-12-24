@@ -1,0 +1,1684 @@
+{
+ "version": "1.0.0",
+ "updated": "2026-12-24",
+ "title": "XAUUSD Order Flow Mastery",
+ "author": "Satender Kumar",
+ "guides": {
+  "1": {
+   "title": "Multi-Timeframe Key Levels",
+   "file": "1-multi-timeframe-key-levels.pdf",
+   "pages": 3
+  },
+  "2": {
+   "title": "Price Action: 15 Terms",
+   "file": "2-price-action-15-terms.pdf",
+   "pages": 6
+  },
+  "3": {
+   "title": "Advanced Liquidity Masterclass",
+   "file": "3-advanced-liquidity-masterclass.pdf",
+   "pages": 3
+  },
+  "4": {
+   "title": "Order Flow Reading Guide",
+   "file": "4-order-flow-reading-guide.pdf",
+   "pages": 5
+  },
+  "5": {
+   "title": "Order Flow Guide",
+   "file": "5-order-flow-guide.pdf",
+   "pages": 5
+  },
+  "6": {
+   "title": "Bookmap Liquidity and Accuracy",
+   "file": "6-bookmap-liquidity-and-accuracy.pdf",
+   "pages": 5
+  },
+  "7": {
+   "title": "Gold Probability Models",
+   "file": "7-gold-probability-models.pdf",
+   "pages": 7
+  }
+ },
+ "days": [
+  {
+   "day": 1,
+   "title": "Build your map",
+   "question": "Which prices matter?",
+   "color": "blue"
+  },
+  {
+   "day": 2,
+   "title": "Read the structure",
+   "question": "Who is in control?",
+   "color": "teal"
+  },
+  {
+   "day": 3,
+   "title": "Breaks and traps",
+   "question": "Was that move real?",
+   "color": "purple"
+  },
+  {
+   "day": 4,
+   "title": "Order flow",
+   "question": "Who is attacking?",
+   "color": "green"
+  },
+  {
+   "day": 5,
+   "title": "Bookmap and volume",
+   "question": "Where are the orders waiting?",
+   "color": "amber"
+  },
+  {
+   "day": 6,
+   "title": "Odds, timing and risk",
+   "question": "Is it worth it?",
+   "color": "navy"
+  }
+ ],
+ "lessons": [
+  {
+   "id": 1,
+   "day": 1,
+   "slug": "two-gold-prices",
+   "title": "Spot gold and gold futures",
+   "question": "Which gold price am I looking at?",
+   "grade": "fact",
+   "answer": "There are two. XAUUSD is spot gold, quoted by your broker in dollars per ounce. GC is gold futures, traded on COMEX in New York. They move together, but the numbers are different. Order-flow tools need GC, because spot gold has no single central order book.",
+   "see": [
+    [
+     "XAUUSD on your broker",
+     "The spot price, plus your broker’s spread",
+     "Each broker differs slightly"
+    ],
+    [
+     "GC on COMEX",
+     "Real trades and real waiting orders",
+     "Only shows that one market"
+    ],
+    [
+     "GC a few dollars above spot",
+     "Normal. This gap is called the basis",
+     "It changes every day"
+    ]
+   ],
+   "confirm": "You can name the market, the feed and the contract on your screen.",
+   "wrong_if": "You compare a GC level with an XAUUSD chart without converting it.",
+   "example": "On 22 December 2026 the guide measured GC at 3,610.7 and spot at 3,594.5. The gap was 16.2 dollars.",
+   "mistake": "Thinking your broker’s volume is the whole gold market. It is only that broker.",
+   "task": "Open XAUUSD and GC side by side. Write both prices at the same minute and subtract.",
+   "quiz": {
+    "question": "Why do order-flow tools use GC and not spot gold?",
+    "options": [
+     "Spot gold has no single central order book",
+     "GC never closes",
+     "GC is always cheaper"
+    ],
+    "answer": 0,
+    "why": "Spot gold is traded privately between dealers and brokers. GC has one exchange book that everyone can see."
+   },
+   "words": [
+    [
+     "Spot",
+     "Gold priced for near-immediate delivery"
+    ],
+    [
+     "Futures",
+     "A contract to buy or sell gold on a later date"
+    ],
+    [
+     "Feed",
+     "The source your chart gets its prices from"
+    ]
+   ],
+   "guides": [
+    [
+     "6",
+     3
+    ],
+    [
+     "4",
+     4
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "day": 1,
+   "slug": "top-down-map",
+   "title": "Month, week and day levels",
+   "question": "Which big levels go on my chart first?",
+   "grade": "method",
+   "answer": "Start big, then go small: month, week, day. For each finished period mark the high and the low. These are places where price turned before, so many traders watch them. They show where to look. They do not tell you what will happen.",
+   "see": [
+    [
+     "Previous month high and low",
+     "The widest useful frame",
+     "Can be far from today’s price"
+    ],
+    [
+     "Previous week high and low",
+     "The working range",
+     "A new week can start with a gap"
+    ],
+    [
+     "Previous day high and low",
+     "The levels most used intraday",
+     "Your day start time changes them"
+    ]
+   ],
+   "confirm": "The period has finished, so the level can no longer move.",
+   "wrong_if": "You marked today’s high as if it were final. It is still developing.",
+   "example": "If yesterday’s high was 2,040 and the low 2,000, those two lines stay fixed all of today.",
+   "mistake": "Drawing every level on the chart. Keep only the nearest ones above and below price.",
+   "task": "Mark six lines: previous month, week and day, high and low. Then hide any that are far away.",
+   "quiz": {
+    "question": "Which level can still change today?",
+    "options": [
+     "Previous week low",
+     "Previous day high",
+     "Current day high"
+    ],
+    "answer": 2,
+    "why": "The current day is not finished. Finished periods are frozen."
+   },
+   "words": [
+    [
+     "PMH / PML",
+     "Previous month high and low"
+    ],
+    [
+     "PWH / PWL",
+     "Previous week high and low"
+    ],
+    [
+     "PDH / PDL",
+     "Previous day high and low"
+    ]
+   ],
+   "guides": [
+    [
+     "1",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "day": 1,
+   "slug": "session-and-swing-levels",
+   "title": "Session and swing levels",
+   "question": "What are the levels inside today?",
+   "grade": "method",
+   "answer": "Three trading sessions leave their own highs and lows: Asia, London and New York. Swings do too. A swing high is a candle with lower highs on both sides. A swing low is the opposite. Equal highs or lows are places where stop orders probably gather.",
+   "see": [
+    [
+     "Asia high and low",
+     "The first range of the day",
+     "Often a quiet range"
+    ],
+    [
+     "4-hour and 1-hour swings",
+     "The main turning points",
+     "Only confirmed after later candles"
+    ],
+    [
+     "Two highs at nearly one price",
+     "Stops may sit just above",
+     "Stops are guessed, never seen"
+    ]
+   ],
+   "confirm": "At least two candles have closed on each side of the swing.",
+   "wrong_if": "You marked a swing while the last candle was still open.",
+   "example": "The price action guide marks a 4-hour swing only when it goes beyond the two candles on each side.",
+   "mistake": "Changing session times from day to day. Choose one set of hours and keep it.",
+   "task": "Mark the Asia high and low. Note what price did when London first reached one of them.",
+   "quiz": {
+    "question": "When is a swing high confirmed?",
+    "options": [
+     "As soon as price touches it",
+     "After lower candles form on both sides",
+     "When volume is high"
+    ],
+    "answer": 1,
+    "why": "You need candles after the high to know it was a turning point."
+   },
+   "words": [
+    [
+     "Swing",
+     "A local turning point"
+    ],
+    [
+     "EQH / EQL",
+     "Equal highs, equal lows"
+    ],
+    [
+     "BSL / SSL",
+     "Buy-side and sell-side liquidity: likely stops above highs and below lows"
+    ]
+   ],
+   "guides": [
+    [
+     "1",
+     2
+    ],
+    [
+     "2",
+     1
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "day": 1,
+   "slug": "calculated-levels",
+   "title": "Midpoint, pivot, VWAP and round numbers",
+   "question": "Which levels come from a formula?",
+   "grade": "fact",
+   "answer": "Some levels are calculated. The midpoint is halfway between a high and a low. The daily pivot is the average of yesterday’s high, low and close. VWAP is the average price weighted by volume. The formulas are facts. Whether price reacts there is something to test.",
+   "see": [
+    [
+     "Price above VWAP",
+     "Buyers are ahead so far today",
+     "A flat VWAP says little"
+    ],
+    [
+     "Pivot near another level",
+     "Two reasons to watch one area",
+     "Still not a signal"
+    ],
+    [
+     "Round number, such as 4,100",
+     "Orders tend to gather",
+     "The exact turn is rarely on the number"
+    ]
+   ],
+   "confirm": "You used the same feed and the same day start for every input.",
+   "wrong_if": "Two platforms show different values and you do not know why.",
+   "example": "High 2,040, low 2,000, close 2,030. Midpoint 2,020. Pivot 2,023.33. First resistance 2,046.67.",
+   "mistake": "Counting five lines at one price as five separate reasons. They often use the same highs and lows.",
+   "task": "Work out yesterday’s midpoint and pivot by hand. Check them with the levels calculator.",
+   "quiz": {
+    "question": "High 2,040 and low 2,000. What is the midpoint?",
+    "options": [
+     "2,023.33",
+     "2,030",
+     "2,020"
+    ],
+    "answer": 2,
+    "why": "(2,040 + 2,000) ÷ 2 = 2,020. The pivot also uses the close."
+   },
+   "words": [
+    [
+     "Pivot",
+     "(high + low + close) ÷ 3"
+    ],
+    [
+     "VWAP",
+     "Volume-weighted average price"
+    ],
+    [
+     "Confluence",
+     "Several levels close together"
+    ]
+   ],
+   "guides": [
+    [
+     "1",
+     2
+    ],
+    [
+     "1",
+     3
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "day": 2,
+   "slug": "trend-structure",
+   "title": "Trend structure",
+   "question": "Is gold going up, down or sideways?",
+   "grade": "method",
+   "answer": "Look at the swings, not the last candle. Higher highs and higher lows mean up. Lower highs and lower lows mean down. If neither side is stepping, it is a range. You need at least two highs and two lows before you name a trend.",
+   "see": [
+    [
+     "Higher high, higher low",
+     "Buyers are in control",
+     "One close past the last swing low can end it"
+    ],
+    [
+     "Lower high, lower low",
+     "Sellers are in control",
+     "Bounces can be large"
+    ],
+    [
+     "Highs and lows stop stepping",
+     "No side is in control",
+     "Can last longer than you expect"
+    ]
+   ],
+   "confirm": "Two highs and two lows step the same way.",
+   "wrong_if": "Price closes past the last swing that held the trend.",
+   "example": "December 2026, 4-hour chart: highs 3,854.4, 3,747.7, 3,719.3, 3,690.3 and lows 3,641.6, 3,613.6, 3,567.9. Each one is lower: a downtrend.",
+   "mistake": "Calling a new trend because of one big candle.",
+   "task": "Label the last four swings on the 4-hour chart. Say “up”, “down” or “range” out loud.",
+   "quiz": {
+    "question": "Price makes a lower high, then a lower low. What is it?",
+    "options": [
+     "Range",
+     "Uptrend",
+     "Downtrend"
+    ],
+    "answer": 2,
+    "why": "Both the high and the low stepped down."
+   },
+   "words": [
+    [
+     "HH / HL",
+     "Higher high, higher low"
+    ],
+    [
+     "LH / LL",
+     "Lower high, lower low"
+    ],
+    [
+     "Protected swing",
+     "The swing that must hold for the trend to continue"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     2
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "day": 2,
+   "slug": "support-resistance",
+   "title": "Support, resistance and role reversal",
+   "question": "Where did buyers or sellers step in before?",
+   "grade": "method",
+   "answer": "Support is a floor where buyers have stepped in. Resistance is a ceiling where sellers have. When a floor breaks, it often becomes a ceiling. That is called role reversal. A level is an area, not an exact price, and it is never a wall.",
+   "see": [
+    [
+     "Lows at nearly the same price",
+     "Buyers defended it",
+     "Each test can weaken it"
+    ],
+    [
+     "Long wicks and closes away",
+     "The level is reacting",
+     "Wait for the candle to close"
+    ],
+    [
+     "Old floor stops a bounce",
+     "Role reversal",
+     "It does not always happen"
+    ]
+   ],
+   "confirm": "Price touches the area, then a candle closes away from it.",
+   "wrong_if": "A candle closes through the area.",
+   "example": "Lows at 3,567.9 on 22 December and 3,568.0 on 23 December 2026. Buyers stepped in twice, 0.1 dollars apart.",
+   "mistake": "Buying a third touch without looking. Many levels break on a later test.",
+   "task": "Find one floor that broke. Did price come back to it? What happened there?",
+   "quiz": {
+    "question": "Old support at 3,736.7 later stops a bounce. What is that called?",
+    "options": [
+     "A breakout",
+     "Role reversal",
+     "A range"
+    ],
+    "answer": 1,
+    "why": "The same price now does the opposite job."
+   },
+   "words": [
+    [
+     "Support",
+     "A floor where buyers stepped in"
+    ],
+    [
+     "Resistance",
+     "A ceiling where sellers stepped in"
+    ],
+    [
+     "Zone",
+     "A price area, not one exact line"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     2
+    ],
+    [
+     "2",
+     3
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "day": 2,
+   "slug": "range-and-zones",
+   "title": "Ranges, supply and demand",
+   "question": "Is price cheap or expensive inside the range?",
+   "grade": "method",
+   "answer": "A range is price moving between a floor and a ceiling. Halfway is the middle, called equilibrium. The top half is called premium and the bottom half discount. Supply and demand zones are the small areas where a strong move started.",
+   "see": [
+    [
+     "Closes stay between two edges",
+     "A range",
+     "It ends with a close outside"
+    ],
+    [
+     "Price in the middle",
+     "The worst place to decide",
+     "Edges are far away on both sides"
+    ],
+    [
+     "Return to where a drop began",
+     "A supply zone is being tested",
+     "Wide zones always seem to work"
+    ]
+   ],
+   "confirm": "There are two touches on each side and no close outside.",
+   "wrong_if": "A candle closes outside the range on your chosen timeframe.",
+   "example": "7 to 9 December 2026: 15 four-hour candles in a row closed between 3,736.7 and 3,801.3.",
+   "mistake": "Moving the range edges after price has already moved.",
+   "task": "Draw one range. Mark the middle. Note how often price crossed the middle with no clear result.",
+   "quiz": {
+    "question": "What does “discount” mean here?",
+    "options": [
+     "The lower half of a chosen range",
+     "A price that must go up",
+     "A cheaper broker"
+    ],
+    "answer": 0,
+    "why": "It only describes location. Price can still fall further."
+   },
+   "words": [
+    [
+     "Equilibrium",
+     "The middle of a range"
+    ],
+    [
+     "Premium / discount",
+     "The upper half / the lower half"
+    ],
+    [
+     "Supply / demand zone",
+     "The area where a strong drop / rise began"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     2
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "day": 2,
+   "slug": "bos-choch",
+   "title": "BOS, CHoCH and pullbacks",
+   "question": "Is the trend continuing or changing?",
+   "grade": "method",
+   "answer": "A BOS is a close beyond the last swing in the trend’s direction: the trend continues. A CHoCH is the first close against it: an early warning. A pullback is just a smaller move against the trend. Most bounces are pullbacks, not reversals.",
+   "see": [
+    [
+     "Close past the swing, with the trend",
+     "BOS: the trend continues",
+     "Can still fail straight away"
+    ],
+    [
+     "Close past the swing, against the trend",
+     "CHoCH: first warning",
+     "One is not a full reversal"
+    ],
+    [
+     "Only a wick past the swing",
+     "Not a break in this course",
+     "Wait for the close"
+    ]
+   ],
+   "confirm": "The candle closes past the swing point.",
+   "wrong_if": "The next candles close straight back.",
+   "example": "December 2026: a close at 3,622.4 below the 3,641.6 low was a BOS. A later close at 3,625.6 above 3,621.9 was a CHoCH.",
+   "mistake": "Treating the first CHoCH as proof that the trend has turned.",
+   "task": "On one old chart mark three BOS and one CHoCH. Use closes only.",
+   "quiz": {
+    "question": "In a downtrend, price closes above the last lower high for the first time. What is it?",
+    "options": [
+     "Pullback",
+     "BOS",
+     "CHoCH"
+    ],
+    "answer": 2,
+    "why": "It is the first close against the trend. It warns, it does not prove."
+   },
+   "words": [
+    [
+     "BOS",
+     "Break of structure: with the trend"
+    ],
+    [
+     "CHoCH",
+     "Change of character: against the trend"
+    ],
+    [
+     "MSS",
+     "Market structure shift: a CHoCH with a strong move"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     4
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "day": 3,
+   "slug": "breakout-breakdown",
+   "title": "Breakout and breakdown",
+   "question": "Did the level really break?",
+   "grade": "method",
+   "answer": "A break needs a close, not a touch. A breakout closes above resistance. A breakdown closes below support. A wide candle is a better sign than a small one. Judge the close on the same timeframe you used to draw the level.",
+   "see": [
+    [
+     "Wide candle closes beyond",
+     "A stronger break",
+     "You may be late if it is far away"
+    ],
+    [
+     "Small candle closes beyond",
+     "A weaker break",
+     "Needs help from the next candles"
+    ],
+    [
+     "Wick beyond, close inside",
+     "No break",
+     "May be a trap"
+    ]
+   ],
+   "confirm": "The candle closes beyond the level and is larger than recent ones.",
+   "wrong_if": "Price closes back on the old side of the level.",
+   "example": "10 December 2026: a 4-hour close at 3,722.6 broke the 3,736.7 floor. The candle was 1.7 times its recent average size.",
+   "mistake": "Entering on the wick, before the candle has closed.",
+   "task": "Find five breaks. Write “close” or “only a wick” beside each one.",
+   "quiz": {
+    "question": "A wick goes above 3,662.6 but the candle closes at 3,655. Is it a breakout?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 1,
+    "why": "The close stayed below the level. In this course only a close counts."
+   },
+   "words": [
+    [
+     "Breakout",
+     "A close above resistance"
+    ],
+    [
+     "Breakdown",
+     "A close below support"
+    ],
+    [
+     "Close",
+     "The last price of a candle"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     3
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "day": 3,
+   "slug": "retest",
+   "title": "Retest and failed retest",
+   "question": "Price came back. Did the break hold?",
+   "grade": "method",
+   "answer": "After a break, price often returns to the level. That is a retest. If a candle closes on the new side, the break is holding. If it closes back on the old side, the break has failed. Many breaks never give a retest, so do not expect one every time.",
+   "see": [
+    [
+     "Dip to the level, close above it",
+     "The breakout is holding",
+     "A small wick through is normal"
+    ],
+    [
+     "Close back below after a breakout",
+     "The breakout failed",
+     "Buyers can still return"
+    ],
+    [
+     "No return at all",
+     "The move left without a retest",
+     "Do not chase it"
+    ]
+   ],
+   "confirm": "The candle touches the level and closes on the breakout side.",
+   "wrong_if": "The candle closes on the old side of the level.",
+   "example": "23 December 2026: price dipped to 3,606.6 and closed at 3,621.5, above the 3,613.6 edge. The next candle closed at 3,649.1.",
+   "mistake": "Assuming every break must come back. Many do not.",
+   "task": "Take the five breaks from the last lesson. Count held, failed and no retest.",
+   "quiz": {
+    "question": "After a breakout, price returns and closes back below the level. What happened?",
+    "options": [
+     "The breakout failed",
+     "Nothing yet",
+     "The retest held"
+    ],
+    "answer": 0,
+    "why": "The close is back on the old side, so the break did not hold."
+   },
+   "words": [
+    [
+     "Retest",
+     "A return to a broken level"
+    ],
+    [
+     "Continuation",
+     "The move goes on after the retest"
+    ],
+    [
+     "Invalidation",
+     "The price that proves the idea wrong"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     3
+    ],
+    [
+     "2",
+     5
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "day": 3,
+   "slug": "fakeout-sweep",
+   "title": "Fakeouts and liquidity sweeps",
+   "question": "Was that spike a trap?",
+   "grade": "method",
+   "answer": "A fakeout pokes through a level and closes back inside. A liquidity sweep does the same at an obvious high or low, where stops probably sit, then turns sharply. The two often look the same. You can see the price action. You cannot see anyone’s intention.",
+   "see": [
+    [
+     "Poke out, close inside",
+     "Fakeout",
+     "The next candle can still break out"
+    ],
+    [
+     "Spike past an old high, fast return",
+     "Sweep",
+     "Stops are guessed, not seen"
+    ],
+    [
+     "Two closes beyond the level",
+     "Probably a real break",
+     "It can still fail later"
+    ]
+   ],
+   "confirm": "The candle closes back inside, and the next one follows through.",
+   "wrong_if": "Price closes beyond the end of the spike.",
+   "example": "13 December 2026: price spiked to 3,747.7, over the 3,740.2 high, and closed at 3,712.0. It traded at 3,654.4 the next day.",
+   "mistake": "Calling every long wick a sweep. Look for a clear old high or low first.",
+   "task": "Find three spikes past an old high or low. Write what the next two candles did.",
+   "quiz": {
+    "question": "What is the best evidence that a spike was a trap?",
+    "options": [
+     "Many people said so",
+     "It was very fast",
+     "It closed back inside and price followed through"
+    ],
+    "answer": 2,
+    "why": "Speed alone proves nothing. The close and the follow-through matter."
+   },
+   "words": [
+    [
+     "Fakeout",
+     "A false break that closes back inside"
+    ],
+    [
+     "Sweep",
+     "A fast move through likely stops, then a turn"
+    ],
+    [
+     "Trapped traders",
+     "People who entered on the false break"
+    ]
+   ],
+   "guides": [
+    [
+     "2",
+     4
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 12,
+   "day": 3,
+   "slug": "price-zones",
+   "title": "Gaps, order blocks and other zones",
+   "question": "What are FVG, OB, breaker and IFVG?",
+   "grade": "unproven",
+   "answer": "These are names traders give to small areas on a chart. A fair value gap is space that three candles left behind. An order block is the last opposite candle before a strong move. They are useful labels for location. They do not prove that a bank placed orders there.",
+   "see": [
+    [
+     "Wicks of candles 1 and 3 do not meet",
+     "A fair value gap",
+     "Many are never filled"
+    ],
+    [
+     "Last opposite candle before a strong move",
+     "An order block",
+     "Rules differ between teachers"
+    ],
+    [
+     "A zone fails, then acts from the other side",
+     "Breaker or inverse gap",
+     "The label is given afterwards"
+    ]
+   ],
+   "confirm": "Price returns to the zone and closes away from it.",
+   "wrong_if": "A candle closes through the whole zone.",
+   "example": "Invented example. Candle 1 has a high of 4,010 and candle 3 has a low of 4,016. The gap is 4,010 to 4,016 and its middle is 4,013.",
+   "mistake": "Marking every gap. Keep only those that began with a strong move at a key level.",
+   "task": "Find five gaps. Write “filled”, “half filled” or “not filled” after 20 candles.",
+   "quiz": {
+    "question": "What does an order block prove?",
+    "options": [
+     "A bank bought there",
+     "Nothing about who traded; it marks a location",
+     "Price will turn there"
+    ],
+    "answer": 1,
+    "why": "A candle shows price. It never shows who was trading."
+   },
+   "words": [
+    [
+     "FVG",
+     "Fair value gap"
+    ],
+    [
+     "CE",
+     "The middle of a gap"
+    ],
+    [
+     "IFVG",
+     "A broken gap used from the other side"
+    ],
+    [
+     "Breaker",
+     "A failed order block, tested from the other side"
+    ]
+   ],
+   "guides": [
+    [
+     "3",
+     2
+    ],
+    [
+     "1",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 13,
+   "day": 4,
+   "slug": "order-book",
+   "title": "Attackers and defenders",
+   "question": "What actually moves the price?",
+   "grade": "fact",
+   "answer": "Every trade has one buyer and one seller. So ask who was in a hurry. Market orders attack: they trade now and pay the spread. Limit orders defend: they wait at a price. Price moves when the defenders at a price are used up or leave.",
+   "see": [
+    [
+     "Market buying hits the ask",
+     "Aggressive buyers",
+     "They may be absorbed"
+    ],
+    [
+     "Large limit orders below price",
+     "Buyers are waiting",
+     "They can be cancelled at any time"
+    ],
+    [
+     "Wide gap between bid and ask",
+     "A thin market",
+     "Costs are higher"
+    ]
+   ],
+   "confirm": "Attackers trade and price actually moves.",
+   "wrong_if": "Attackers trade heavily and price does not move.",
+   "example": "If the best ask has 40 contracts and someone buys 60 at market, the ask is used up and price ticks higher.",
+   "mistake": "Saying “there were more buyers than sellers”. Traded amounts are always equal.",
+   "task": "Watch a live or replayed order ladder for ten minutes. Say “attack” each time a price level empties.",
+   "quiz": {
+    "question": "Which order attacks?",
+    "options": [
+     "A market order",
+     "A cancelled order",
+     "A limit order"
+    ],
+    "answer": 0,
+    "why": "A market order trades immediately against waiting orders."
+   },
+   "words": [
+    [
+     "Bid / ask",
+     "Highest waiting buy price / lowest waiting sell price"
+    ],
+    [
+     "Spread",
+     "The gap between bid and ask"
+    ],
+    [
+     "DOM",
+     "Depth of market: orders waiting at each price"
+    ]
+   ],
+   "guides": [
+    [
+     "4",
+     1
+    ]
+   ]
+  },
+  {
+   "id": 14,
+   "day": 4,
+   "slug": "volume-effort",
+   "title": "Volume: effort against result",
+   "question": "Did the effort move the price?",
+   "grade": "method",
+   "answer": "Volume is how much traded. Compare it with how far price moved. Big effort and a big move is a real push. Big effort and a small move means someone is absorbing it. Use real volume from GC. Most spot charts show tick volume, which only counts price updates.",
+   "see": [
+    [
+     "High volume, big move",
+     "A real push",
+     "News can cause it too"
+    ],
+    [
+     "High volume, small move",
+     "Someone is absorbing",
+     "You need a level nearby"
+    ],
+    [
+     "Low volume, big move",
+     "A thin market",
+     "Easily reversed"
+    ]
+   ],
+   "confirm": "You compared the bar with others from the same time of day.",
+   "wrong_if": "You compared a quiet Asia bar with a busy New York bar.",
+   "example": "Invented example. Two bars each trade 900 contracts. One moves 6 dollars and the other 0.5. The second one met strong defenders.",
+   "mistake": "Using spot tick volume as if it were contracts traded.",
+   "task": "Label 20 GC bars with effort (high or low) and result (big or small).",
+   "quiz": {
+    "question": "Volume is very high but price barely moves. What is likely?",
+    "options": [
+     "A holiday",
+     "Nobody is trading",
+     "Someone is absorbing the attack"
+    ],
+    "answer": 2,
+    "why": "Large trades with no progress mean the waiting side is taking them."
+   },
+   "words": [
+    [
+     "Tick volume",
+     "Number of price updates"
+    ],
+    [
+     "Real volume",
+     "Contracts actually traded"
+    ],
+    [
+     "Absorption",
+     "Waiting orders soak up the attack"
+    ]
+   ],
+   "guides": [
+    [
+     "4",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 15,
+   "day": 4,
+   "slug": "delta-cvd",
+   "title": "Delta and CVD",
+   "question": "Which side is attacking now?",
+   "grade": "fact",
+   "answer": "Delta is market buying minus market selling in one bar. CVD adds every bar’s delta into a running total. Read the slope of CVD, not its number. When price makes a new high but CVD does not, buyers may be tiring. That is a warning, never a signal on its own.",
+   "see": [
+    [
+     "Price up, CVD up",
+     "Buyers are working",
+     "It can stop at a level"
+    ],
+    [
+     "Price higher, CVD lower",
+     "Buyers are weakening",
+     "Repeats often in strong trends"
+    ],
+    [
+     "CVD up, price stuck",
+     "Sellers are absorbing",
+     "Buyers may still win"
+    ]
+   ],
+   "confirm": "Price turns at a marked level after the divergence.",
+   "wrong_if": "Price keeps closing in the old direction.",
+   "example": "180 contracts bought at the ask and 120 sold at the bid: delta is +60 and volume is 300.",
+   "mistake": "Believing that positive delta means price must rise.",
+   "task": "Pause a replay. Say the slope of CVD out loud, then look at price. Repeat ten times.",
+   "quiz": {
+    "question": "320 bought at the ask, 210 sold at the bid. What is delta?",
+    "options": [
+     "+530",
+     "+110",
+     "−110"
+    ],
+    "answer": 1,
+    "why": "320 − 210 = +110. The total volume is 530."
+   },
+   "words": [
+    [
+     "Delta",
+     "Buys at the ask minus sells at the bid"
+    ],
+    [
+     "CVD",
+     "Cumulative volume delta"
+    ],
+    [
+     "Divergence",
+     "Price and CVD disagree"
+    ]
+   ],
+   "guides": [
+    [
+     "5",
+     1
+    ],
+    [
+     "4",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 16,
+   "day": 4,
+   "slug": "footprint",
+   "title": "Reading a footprint",
+   "question": "Where inside the candle did they fight?",
+   "grade": "method",
+   "answer": "A footprint shows trades at each price inside a candle. The left number is selling at the bid. The right number is buying at the ask. Compare diagonally: each ask with the bid one tick lower. If one side is three times the other, it is called an imbalance.",
+   "see": [
+    [
+     "Three imbalances in a row",
+     "A strong push",
+     "Common during news"
+    ],
+    [
+     "Big numbers, price stops",
+     "Absorption",
+     "The defender can leave"
+    ],
+    [
+     "Numbers shrink at the high",
+     "Buyers are running out",
+     "Quiet hours look the same"
+    ]
+   ],
+   "confirm": "The next bars hold beyond the stacked prices.",
+   "wrong_if": "Price closes back through the stack.",
+   "example": "Ask 45 against bid 14 one tick lower: 45 ÷ 14 = 3.2, a buy imbalance. Ask 30 against bid 18: 1.7, no imbalance.",
+   "mistake": "Comparing numbers straight across instead of diagonally.",
+   "task": "Read five footprint bars. Mark each imbalance and write who controlled the bar.",
+   "quiz": {
+    "question": "Ask is 118. The bid on the same row is 31, and one tick lower it is 28. Which do you compare?",
+    "options": [
+     "118 with 31",
+     "118 with 28"
+    ],
+    "answer": 1,
+    "why": "Compare diagonally: 118 ÷ 28 = 4.2, so it is a buy imbalance."
+   },
+   "words": [
+    [
+     "Cell",
+     "Sells at bid × buys at ask, at one price"
+    ],
+    [
+     "Imbalance",
+     "One side at least 3 times the other, diagonally"
+    ],
+    [
+     "Unfinished auction",
+     "Both sides still traded at the very high or low"
+    ]
+   ],
+   "guides": [
+    [
+     "5",
+     2
+    ],
+    [
+     "4",
+     3
+    ]
+   ]
+  },
+  {
+   "id": 17,
+   "day": 5,
+   "slug": "heatmap",
+   "title": "Reading a Bookmap screen",
+   "question": "What do the colours and dots mean?",
+   "grade": "fact",
+   "answer": "Bands are orders that are waiting. Dots are trades that happened. A brighter band means a larger order. Green dots are market buys and red dots are market sells. A red band does not mean “sell”. Its position tells you the side: below price are buyers, above price are sellers.",
+   "see": [
+    [
+     "Bright band below price",
+     "Buyers waiting",
+     "They can cancel"
+    ],
+    [
+     "Big dots, band stays, no movement",
+     "The level is working",
+     "It can be used up later"
+    ],
+    [
+     "Dark area",
+     "Few orders there",
+     "Price can move through fast"
+    ]
+   ],
+   "confirm": "Trades hit the band and it is still there.",
+   "wrong_if": "The band disappears before price arrives.",
+   "example": "In the guide’s drawn screen, big red dots hit a bright band at 3,614 and price stops falling. Sellers were absorbed.",
+   "mistake": "Reading a red band as a sell signal. The colour shows size, not direction.",
+   "task": "On one replay, name five things in order: band, side, size, dots, result.",
+   "quiz": {
+    "question": "A bright red band sits below the current price. What is it?",
+    "options": [
+     "A stop loss",
+     "A sell signal",
+     "A large group of waiting buy orders"
+    ],
+    "answer": 2,
+    "why": "Below price are buyers. The colour only shows that the order is large. Your colour theme may differ."
+   },
+   "words": [
+    [
+     "Heatmap",
+     "Waiting orders shown as colour over time"
+    ],
+    [
+     "Band / wall",
+     "A large waiting order at one price"
+    ],
+    [
+     "Bubble / dot",
+     "Trades that filled at that price"
+    ]
+   ],
+   "guides": [
+    [
+     "6",
+     1
+    ],
+    [
+     "4",
+     4
+    ]
+   ]
+  },
+  {
+   "id": 18,
+   "day": 5,
+   "slug": "walls-four-outcomes",
+   "title": "Walls: held, absorbed, broken, swept",
+   "question": "What happened when price met the wall?",
+   "grade": "unproven",
+   "answer": "A wall is an order much larger than its neighbours. Start with five times larger, then test your own number. Four things can happen. It holds. It absorbs a big attack. It breaks. Or price sweeps past and returns. Name the result only after price has moved away.",
+   "see": [
+    [
+     "Wall stays, few trades, price leaves",
+     "Held",
+     "The next test may be stronger"
+    ],
+    [
+     "Many big dots, wall stays",
+     "Absorbed",
+     "Repeated tests can use it up"
+    ],
+    [
+     "Wall eaten or gone, price stays past",
+     "Broken",
+     "Needs time beyond, not one tick"
+    ],
+    [
+     "Quick poke, price returns",
+     "Swept",
+     "Stops are guessed"
+    ]
+   ],
+   "confirm": "Price leaves the level after trades hit the wall.",
+   "wrong_if": "Price trades through the wall and stays there.",
+   "example": "Neighbours are about 25 contracts and one order is 240. 240 ÷ 25 is about 10 times normal.",
+   "mistake": "Trusting a wall before anything has traded against it. It may be pulled.",
+   "task": "Log ten walls, including the failures. Mark H, A, B or S after price moves away.",
+   "quiz": {
+    "question": "A wall vanishes just before price reaches it. How should you treat it?",
+    "options": [
+     "As strong support",
+     "As not a level",
+     "As proof of cheating"
+    ],
+    "answer": 1,
+    "why": "It never traded, so it tells you nothing about a real defence. You cannot prove why it was removed."
+   },
+   "words": [
+    [
+     "Pulled",
+     "Cancelled before price arrives"
+    ],
+    [
+     "Iceberg",
+     "An order that shows only part of its size"
+    ],
+    [
+     "Spoofing",
+     "Orders placed with the plan to cancel them"
+    ]
+   ],
+   "guides": [
+    [
+     "6",
+     2
+    ],
+    [
+     "4",
+     4
+    ]
+   ]
+  },
+  {
+   "id": 19,
+   "day": 5,
+   "slug": "basis",
+   "title": "From GC to your XAUUSD chart",
+   "question": "How do I move a futures level to my chart?",
+   "grade": "fact",
+   "answer": "Take the gap between GC and spot right now. This is the basis. Subtract it from the GC level to get your XAUUSD level. Measure it again every session, because it shrinks as the contract gets close to expiry and jumps when traders move to the next contract.",
+   "see": [
+    [
+     "Basis measured minutes ago",
+     "Usually cents of error",
+     "Based on a small test"
+    ],
+    [
+     "Basis from yesterday",
+     "Often dollars of error",
+     "Do not reuse it"
+    ],
+    [
+     "Contract roll",
+     "The basis jumps",
+     "Measure again after it"
+    ]
+   ],
+   "confirm": "Both prices were taken in the same minute.",
+   "wrong_if": "You used an old basis or the wrong contract month.",
+   "example": "GC 3,610.7 − spot 3,594.5 = 16.2. A GC wall at 3,625.0 becomes 3,625.0 − 16.2 = 3,608.8 on spot.",
+   "mistake": "Drawing one exact line. Draw a small zone around it.",
+   "task": "Measure the basis at the same time on three days. Write how much it changed.",
+   "quiz": {
+    "question": "GC is 4,120, spot is 4,105, and a wall is at 4,130 on GC. Where is it on spot?",
+    "options": [
+     "4,130",
+     "4,145",
+     "4,115"
+    ],
+    "answer": 2,
+    "why": "Basis = 15. 4,130 − 15 = 4,115."
+   },
+   "words": [
+    [
+     "Basis",
+     "Futures price minus spot price"
+    ],
+    [
+     "Contract roll",
+     "Moving to the next expiry month"
+    ],
+    [
+     "Arbitrage",
+     "Trading that keeps two prices close together"
+    ]
+   ],
+   "guides": [
+    [
+     "6",
+     3
+    ],
+    [
+     "6",
+     4
+    ]
+   ]
+  },
+  {
+   "id": 20,
+   "day": 5,
+   "slug": "volume-profile",
+   "title": "Volume profile",
+   "question": "Is price accepted or rejected here?",
+   "grade": "method",
+   "answer": "A volume profile turns volume sideways, so you see how much traded at each price. The busiest price is the POC. The area with about 70% of volume is the value area, from VAL to VAH. At its edges ask one question: is price being accepted or rejected?",
+   "see": [
+    [
+     "Quick poke above VAH, fast return",
+     "Rejected",
+     "News spikes can fake it"
+    ],
+    [
+     "Closes hold and volume builds above",
+     "Accepted",
+     "It can still fall back"
+    ],
+    [
+     "Price in a thin area (LVN)",
+     "May move fast",
+     "The profile is still forming"
+    ]
+   ],
+   "confirm": "Two closes hold beyond the edge and volume builds there.",
+   "wrong_if": "Price returns inside the value area and closes there.",
+   "example": "Invented example. VAH is 4,120. Two 15-minute candles close at 4,123 and 4,125 with growing volume. That is acceptance.",
+   "mistake": "Treating the POC as a target that price must reach.",
+   "task": "Mark yesterday’s POC, VAH and VAL on GC. At the first touch write “accepted” or “rejected” and why.",
+   "quiz": {
+    "question": "What is the POC?",
+    "options": [
+     "The next target",
+     "The highest price",
+     "The price with the most volume"
+    ],
+    "answer": 2,
+    "why": "It shows where most trading happened. It is history, not a promise."
+   },
+   "words": [
+    [
+     "POC",
+     "Point of control: the busiest price"
+    ],
+    [
+     "VAH / VAL",
+     "Value area high / low"
+    ],
+    [
+     "HVN / LVN",
+     "High- and low-volume areas"
+    ]
+   ],
+   "guides": [
+    [
+     "5",
+     3
+    ],
+    [
+     "4",
+     4
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 21,
+   "day": 6,
+   "slug": "sessions-news",
+   "title": "Sessions and news",
+   "question": "Is now a good time to read the market?",
+   "grade": "fact",
+   "answer": "The same signal means more in busy hours. GC is usually busiest when London and New York are both open. Around big US news, waiting orders disappear and spreads widen. Stand aside until things calm down. Clock changes move these times, so check them in March, October and November.",
+   "see": [
+    [
+     "London and New York overlap",
+     "The deepest trading",
+     "Also the fastest"
+    ],
+    [
+     "Asia hours",
+     "Smaller flow",
+     "Walls are weaker"
+    ],
+    [
+     "Minutes before CPI, jobs or the Fed",
+     "Orders vanish",
+     "It gives no direction"
+    ]
+   ],
+   "confirm": "No major news is close and the spread looks normal.",
+   "wrong_if": "The spread is wide or the order book is empty.",
+   "example": "In winter, US data at 08:30 in New York is 19:00 in India. In US summer time it is 18:00.",
+   "mistake": "Trading in the first seconds after a news release.",
+   "task": "Open the session clock in the app. Write your two best hours in your own time zone.",
+   "quiz": {
+    "question": "What usually happens to waiting orders just before big news?",
+    "options": [
+     "They grow",
+     "They disappear",
+     "Nothing"
+    ],
+    "answer": 1,
+    "why": "Large traders cut their risk, so the book gets thin and spreads widen."
+   },
+   "words": [
+    [
+     "CPI / NFP",
+     "US inflation report / US jobs report"
+    ],
+    [
+     "FOMC",
+     "The US Federal Reserve’s rate meeting"
+    ],
+    [
+     "Slippage",
+     "A worse fill than you expected"
+    ]
+   ],
+   "guides": [
+    [
+     "5",
+     4
+    ],
+    [
+     "6",
+     4
+    ]
+   ]
+  },
+  {
+   "id": 22,
+   "day": 6,
+   "slug": "volatility",
+   "title": "Volatility: how far, not which way",
+   "question": "How big could the move be?",
+   "grade": "fact",
+   "answer": "The size of moves can be partly forecast. Calm days tend to follow calm days, and wild days follow wild days. Direction is much harder. Extreme days in gold also happen far more often than a normal bell curve suggests, so always plan for one.",
+   "see": [
+    [
+     "Several wild days",
+     "Tomorrow is likely to be wide too",
+     "It does not say up or down"
+    ],
+    [
+     "ATR rising",
+     "Stops need more room",
+     "Your position must be smaller"
+    ],
+    [
+     "A model says “65% up”",
+     "Ask if it was tested",
+     "In the guide’s test, 65% was really 49%"
+    ]
+   ],
+   "confirm": "You use volatility to set size and distance.",
+   "wrong_if": "You use volatility to guess direction.",
+   "example": "In the guide’s test of 4,995 days, the average next-day range was 1.1% after the calmest days and 2.6% after the wildest.",
+   "mistake": "Using the same stop distance on calm and wild days.",
+   "task": "Write the last five daily ranges. Is today likely to be calm or wild?",
+   "quiz": {
+    "question": "What does ATR tell you?",
+    "options": [
+     "How far price usually moves",
+     "Where banks are buying",
+     "Which way price will go"
+    ],
+    "answer": 0,
+    "why": "It measures size only."
+   },
+   "words": [
+    [
+     "Volatility",
+     "The usual size of price moves"
+    ],
+    [
+     "ATR",
+     "Average true range"
+    ],
+    [
+     "Fat tails",
+     "Extreme days happen more than expected"
+    ],
+    [
+     "Calibration",
+     "60% predictions come true about 60% of the time"
+    ]
+   ],
+   "guides": [
+    [
+     "7",
+     2
+    ],
+    [
+     "7",
+     3
+    ],
+    [
+     "3",
+     2
+    ]
+   ]
+  },
+  {
+   "id": 23,
+   "day": 6,
+   "slug": "odds-expected-value",
+   "title": "Target or stop first, and is it worth it?",
+   "question": "What are the real odds of this trade?",
+   "grade": "fact",
+   "answer": "With no skill, distance decides. The chance of hitting the target first is the stop distance divided by stop plus target. A 2:1 trade then wins about one time in three. After costs you need more than that. Changing the ratio alone never creates an edge.",
+   "see": [
+    [
+     "Stop 10, target 20",
+     "33.3% with no skill",
+     "Ignores time limits and gaps"
+    ],
+    [
+     "Cost of 0.50 on a 10-dollar stop",
+     "Break-even becomes 35%",
+     "Your own costs may be higher"
+    ],
+    [
+     "Same cost on a 2-dollar stop",
+     "Break-even becomes 41.7%",
+     "Tight stops are expensive"
+    ]
+   ],
+   "confirm": "The average result is above zero after costs, using cautious numbers.",
+   "wrong_if": "It only works with a win rate you hope for.",
+   "example": "Break-even = (stop + cost) ÷ (stop + target). (10 + 0.5) ÷ (10 + 20) = 35%.",
+   "mistake": "Being impressed by a high win rate without asking about the distances.",
+   "task": "Put your usual stop, target and costs into the odds calculator. Write your break-even win rate.",
+   "quiz": {
+    "question": "Stop 10 dollars, target 20 dollars, no skill and no costs. What is the chance of target first?",
+    "options": [
+     "66.7%",
+     "50%",
+     "33.3%"
+    ],
+    "answer": 2,
+    "why": "10 ÷ (10 + 20) = 33.3%."
+   },
+   "words": [
+    [
+     "R",
+     "The money you planned to lose if wrong"
+    ],
+    [
+     "Expected value",
+     "The average result per trade after many trades"
+    ],
+    [
+     "Edge",
+     "A real advantage left after costs"
+    ]
+   ],
+   "guides": [
+    [
+     "7",
+     4
+    ],
+    [
+     "7",
+     5
+    ]
+   ]
+  },
+  {
+   "id": 24,
+   "day": 6,
+   "slug": "risk-and-checklist",
+   "title": "Position size and the six questions",
+   "question": "Do I act, and how big?",
+   "grade": "fact",
+   "answer": "Decide where you are wrong first. That sets the stop. The stop sets the size. Then ask six questions: time, level, liquidity, delta, footprint and risk. If any answer is no, there is no trade. Waiting is a decision too.",
+   "see": [
+    [
+     "All six agree",
+     "You may plan a practice trade",
+     "Good setups still lose"
+    ],
+    [
+     "Some steps disagree",
+     "No clear read",
+     "You may miss a move"
+    ],
+    [
+     "Price reaches your exit",
+     "The idea is wrong",
+     "It may turn later. Exit anyway"
+    ]
+   ],
+   "confirm": "Entry, stop, target and size are written before you act.",
+   "wrong_if": "You want to move the stop further away.",
+   "example": "Risk 50 dollars, stop 10 dollars: 50 ÷ 10 = 5 ounces before costs. If your broker’s lot is 100 ounces, that is 0.05 lots.",
+   "mistake": "Choosing the size first and squeezing the stop to fit.",
+   "task": "Replay one session. Run the six questions at one level and fill in one journal row.",
+   "quiz": {
+    "question": "You risk 100 dollars and your stop is 5 dollars away. How many ounces, before costs?",
+    "options": [
+     "5",
+     "20",
+     "500"
+    ],
+    "answer": 1,
+    "why": "100 ÷ 5 = 20 ounces. Round down and allow for costs."
+   },
+   "words": [
+    [
+     "Invalidation",
+     "The price that proves your idea wrong"
+    ],
+    [
+     "Lot",
+     "Your broker’s trade unit. Check how many ounces it is"
+    ],
+    [
+     "Journal",
+     "A record of every planned and skipped trade"
+    ]
+   ],
+   "guides": [
+    [
+     "5",
+     5
+    ],
+    [
+     "2",
+     4
+    ],
+    [
+     "6",
+     5
+    ]
+   ]
+  }
+ ],
+ "plan": [
+  [
+   "Days 1 and 2",
+   "Mark POC, VAH, VAL, VWAP and yesterday’s high and low."
+  ],
+  [
+   "Days 3 and 4",
+   "Label 20 bars: effort against result."
+  ],
+  [
+   "Days 5 and 6",
+   "Say delta and the CVD slope out loud, then look at price."
+  ],
+  [
+   "Days 7 and 8",
+   "Read 20 footprint bars, cell by cell."
+  ],
+  [
+   "Days 9 and 10",
+   "Log 10 walls: held, absorbed, broken or swept. Include pulled walls."
+  ],
+  [
+   "Days 11 to 13",
+   "Run the six questions at one level. Write your read before the result."
+  ],
+  [
+   "Day 14",
+   "Review the log. Count right, wrong and unclear."
+  ]
+ ]
+}
